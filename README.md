@@ -45,3 +45,10 @@ via SharedPreferences). Backend-backed auth is a planned enhancement.
 
 - `lib/config/api_config.dart` contains only a DEV-ONLY key and a local URL — fine to commit, rotate the key for any shared use.
 - Never commit real IPs, passwords, or production keys.
+
+---
+
+## License & Notices
+- **SmartKids Learn (Flutter Kindergarten)** is licensed under the **[MIT License](LICENSE)**.
+- Third-party attributions and non-affiliation notices are listed in **[docs/THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md)**.
+- Security reporting, contribution guidelines, and code of conduct live in **[.github/SECURITY.md](.github/SECURITY.md)**, **[.github/CONTRIBUTING.md](.github/CONTRIBUTING.md)**, and **[.github/CODE_OF_CONDUCT.md](.github/CODE_OF_CONDUCT.md)**. See **[CHANGELOG.md](CHANGELOG.md)** for release history.

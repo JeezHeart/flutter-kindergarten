@@ -49,3 +49,12 @@ app.*.map.json
 *.env
 local.properties
 lib/config/api_config.local.dart
+
+# Local editor & AI tooling / secrets
+.env.local
+.vscode/
+.agents/
+.opencode/
+.cursor/
+.claude/
+
